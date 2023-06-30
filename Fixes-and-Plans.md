@@ -10,5 +10,5 @@
 - [ ] epic project page with effects
 
 ### Fixes
-- [ ] when smartphone is in horizontal view, height 100vh is not properly applied
+- [x] when smartphone is in horizontal view, height 100vh is not properly applied
 - [ ] toggle menu is overlapped with close button
